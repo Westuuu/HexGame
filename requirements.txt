@@ -1,0 +1,9 @@
+annotated-types==0.7.0
+numpy==2.4.4
+pydantic==2.13.4
+pydantic-core==2.46.4
+pyqt6==6.11.0
+pyqt6-qt6==6.11.0
+pyqt6-sip==13.11.1
+typing-extensions==4.15.0
+typing-inspection==0.4.2
