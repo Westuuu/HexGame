@@ -41,3 +41,8 @@ class FileStorageRepository(GameStateStorage):
                 except Exception:
                     pass
         return sorted(states, key=lambda s: s.gameId)
+
+    def deleteGame(self, gameId: str) -> None:
+        filePath = self._getFilePath(gameId)
+        if filePath.exists():
+            filePath.unlink()

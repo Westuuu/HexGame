@@ -10,9 +10,13 @@ class GameStateStorage(ABC):
         pass
 
     @abstractmethod
-    def loadState(self, game_id: int) -> Optional[GameState]:
+    def loadState(self, gameId: str) -> Optional[GameState]:
         pass
 
     @abstractmethod
     def listGames(self) -> list[GameState]:
+        pass
+
+    @abstractmethod
+    def deleteGame(self, gameId: str) -> None:
         pass

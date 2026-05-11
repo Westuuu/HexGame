@@ -2,7 +2,7 @@ import uuid
 
 from hexengine.hexEngine import HexEngine
 from hexengine.model import MoveRequest, GameState
-from util import GameStateStorage
+from util.GameStateStorage import GameStateStorage
 
 
 class GameService:
